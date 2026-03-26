@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of a Frontend Developer & Creative Web Animator.">
+    <title>Creative Developer Portfolio</title>
+    <!-- Preload fonts to avoid FOUT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script>
+
+    <!-- GSAP Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+    <!-- Main JS Modules -->
+    <script type="module" src="js/main.js" defer></script>
+</head>
+
+<body class="loading">
+    <div class="loader">
+        <div class="loader-text">Loading Experience...</div>
+    </div>
+
+    <canvas id="webgl-canvas"></canvas>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-title-line">Hey, I'm</span>
+                    <span class="hero-title-name">Himangshu Biswas</span>
+                </h1>
+                <p class="hero-subtitle">Frontend Developer | Creative Web Animator</p>
+                <a href="#projects" class="btn btn-primary cta-btn">View Projects</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Who I Am</h2>
+                    <p class="about-desc">
+                        I am a BCA student specializing in frontend development with a passion for creative coding.
+                        I build immersive, high-performance web experiences using modern technologies.
+                    </p>
+                    <p class="about-desc">
+                        My goal is to blend seamless performance with stunning visual aesthetics, turning complex ideas
+                        into intuitive digital journeys.
+                    </p>
+                </div>
+                <div class="about-image-wrapper">
+                    <!-- Pointing to the profile image. Please save your uploaded photo as 'assets/profile.jpg' -->
+                    <img src="assets/profile.png" alt="Himangshu Biswas - Self Portrait" class="about-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title text-center">Tech Arsenal</h2>
+                <div class="skills-grid" id="skills-container">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">Selected Work</h2>
+                <div class="projects-grid" id="projects-container">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="section timeline-section">
+            <div class="container">
+                <h2 class="section-title">My Journey</h2>
+                <div class="timeline-container">
+                    <div class="timeline-track" id="timeline-track">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container text-center">
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="contact-subtitle">Currently open for new opportunities.</p>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="John Doe" required aria-label="Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required aria-label="Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" placeholder="Hello..." required aria-label="Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary magnetic-btn">Send Message</button>
+                    <div class="form-status"></div>
+                </form>
+
+                <div class="social-links">
+                    <a href="https://github.com/HIMANGSHU-29" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
+                    <a href="https://www.linkedin.com/in/himangshu-biswas-4aa8343b2" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="social-link">Resume</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
