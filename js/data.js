@@ -47,7 +47,7 @@ export const timeline = [
     {
         year: "2022",
         title: "Started BCA Journey",
-        description: "Began deep diving into computer science fundamentals, data structures, and algorithms."
+        description: "Began deep diving into computer application fundamentals, data structures, and algorithms."
     },
 
 ];
